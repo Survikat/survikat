@@ -5,15 +5,15 @@ I'm a hobbyist programmer (and musician) in the US who makes software, games, an
 I primarily program in Haxe since it's what I'm used to, but I have plans to learn C++ in the future. I also have some knowledge in C#, however I prefer to avoid using it. I don't like C#.
 
 ## Do you use AI?
-**No!** I have never used Generative AI in my projects, the maximum use of AI you'll is me asking it basic questions on documentation or math. I **do not** let it generate code or assets for me. If you plan to contribute to any of my projects, please do not use AI.
-
+**No!** I have never used Generative AI in my projects. At most I've only used it to ask basic questions on documentation or math. I **do not** let it generate code or assets for me. If you plan to contribute to any of my projects, please do not use AI.
+s
 # My Stats
 ![](https://github-readme-stats.shion.dev/api?username=Survikat&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=Survikat&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Survikat&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 # Donate
-Like what I do? Throw me a dime! Here's where I accept donations on currently:
+Like what I do? Throw some change at me! Here's where I accept donations on currently:
 
 ## Monero (XMR)
 I don't really use cryptocurrency, but I do think it's pretty cool as a concept. Nonetheless, you can donate here!
