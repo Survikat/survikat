@@ -6,7 +6,7 @@ I primarily program in Haxe since it's what I'm used to, but I have plans to lea
 
 ## Do you use AI?
 **No!** I have never used Generative AI in my projects. At most I've only used it to ask basic questions on documentation or math. I **do not** let it generate code or assets for me. If you plan to contribute to any of my projects, please do not use AI.
-s
+
 # My Stats
 ![](https://github-readme-stats.shion.dev/api?username=Survikat&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=Survikat&theme=dark&hide_border=false)<br/>
